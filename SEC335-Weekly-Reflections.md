@@ -9,3 +9,4 @@ There is quite a bit of gray space here, which we also explored.
 * While creating scripts, I discovered that our Kali VM does not allow user-created files to be executed. This can be easily changed with:
   * ```bash chmod -x *filename* ```
 * nmap scans are only reliable/accurate if run through root or sudo. We attempted a scan of one system in class without root and it was reported as down even though it had accepted our ping earlier.
+** A good default nmap scan is -A. The OS detection is inaccurate, but it provides traceroute, script scanning, and version detection.
