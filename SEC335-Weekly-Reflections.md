@@ -10,3 +10,7 @@ There is quite a bit of gray space here, which we also explored.
   * ```bash chmod -x *filename* ```
 * nmap scans are only reliable/accurate if run through root or sudo. We attempted a scan of one system in class without root and it was reported as down even though it had accepted our ping earlier.
   * A good default nmap scan is -A. The OS detection is inaccurate, but it provides traceroute, script scanning, and version detection.
+## 9/17/21 - DNS
+* Apparently, we missed a lab during week 2 and we spent the first thirty minutes this class trying to come up with a [port scanning](https://github.com/jfustolojr/SEC-335/blob/main/week3/portscanner2.sh) script that we would have already had the template for if we had completed the lab. This provided some entertaining discussions and frustration :)
+* Our major class activity involved writing a bunch of bash scripts or one-liners to initiate and manipulate [DNS lookups](https://github.com/jfustolojr/SEC-335/blob/main/week3/dns-resolver.sh) or a DNS Zone Transfer (I'll add a link once I research and figure out how this works, exactly).
+  * Some of the one-liners involved ```grep``` along with regular expressions to format command outputs. I'm a big fan of regex so I found this section of the activity the most enjoyable.
