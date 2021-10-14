@@ -9,11 +9,11 @@ The command executes bash script against the vulnerable http service (will be ex
 
 ### 2. Other Scans
 ***
-```nmaptocsv``` exports an nmap scan to a .csv file which can be opened in a spreadsheet like excel. Requires ```python3-pip```
+```nmaptocsv``` exports an nmap scan to a .csv file which can be opened in a spreadsheet, like excel. Requires ```python3-pip```
 
 ### 3. Vulnerability Detection
 ***
-Searching Google and using searchsploit provided exploits against the Apache version running on httpd. It allows remote scripts to be executed and the website's directory allows for full traversal of the system.
+Searching Google and using [searchsploit](https://github.com/jfustolojr/SEC-335/wiki/Metasploit-and-Searchsploit) provided exploits against the Apache version running on httpd. It allows remote scripts to be executed and the website's directory allows for full traversal of the system.
 
 ### 4. Remote Code Execution
 ***
@@ -29,3 +29,17 @@ As for the arguments passed, ```uri=/cgi-bin/status``` specifies the weak securi
 
 We found that samwise can be logged into and decided to target them.
 ### 5. Login
+***
+After discovering samwise's account, we did a basic search of the rockyou password file for samwise:
+
+```zcat /usr/share/wordlists/rockyou.txt.gz | grep samwise```
+
+This provided a list of 22 passwords all containing "samwise." We then used a tool called [hydra](https://github.com/jfustolojr/SEC-335/wiki/Hydra) to run through the list of passwords via ssh connections and discover his password. We were then able to log into samwise's account via ssh.
+### 6. Privilege escalation
+Once we had access to the system, we used [searchsploit](https://github.com/jfustolojr/SEC-335/wiki/Metasploit-and-Searchsploit) again to find an exploit to escalate to an administrator account. Searching for exploits that involved our Linux Kernel Version (2.6), we found some 'Dirty COW' exploits. Now we just needed to transfer the script called 40839.c to the target system (in kali it was stored under ```/usr/share/exploitdb/exploits```).
+
+I accomplished this by invoking a python SimpleHTTP server and connecting to it with wget while logged in as samwise. From there, we used a compiler to be able to execute the script. I don't understand how the command completely works, but it is:
+
+```gcc 40839.c -o [FILENAME] -lpthread -lcrypt```
+
+Then, we ran the compiled exploit, provided a password for the new root user, and were able to log in and achieve root permissions.
