@@ -16,3 +16,5 @@ There is quite a bit of gray space here, which we also explored.
   * Some of the one-liners involved ```grep``` along with regular expressions to format command outputs. I'm a big fan of regex so I found this section of the activity the most enjoyable.
 
 ## 9/24/21
+
+## 10/8/21 - Password Cracking
