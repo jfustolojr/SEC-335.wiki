@@ -15,6 +15,8 @@ There is quite a bit of gray space here, which we also explored.
 * Our major class activity involved writing a bunch of bash scripts or one-liners to initiate and manipulate [DNS lookups](https://github.com/jfustolojr/SEC-335/blob/main/week3/dns-resolver.sh) or a DNS Zone Transfer (I'll add a link once I research and figure out how this works, exactly).
   * Some of the one-liners involved ```grep``` along with regular expressions to format command outputs. I'm a big fan of regex so I found this section of the activity the most enjoyable.
 
-## 9/24/21
+## 9/24/21 - cupcake.shire.local
+
+## 10/1/21 - Password Guessing
 
 ## 10/8/21 - Password Cracking
