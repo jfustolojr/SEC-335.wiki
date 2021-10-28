@@ -20,3 +20,6 @@ There is quite a bit of gray space here, which we also explored.
 ## 10/1/21 - Password Guessing
 
 ## 10/8/21 - Password Cracking
+
+## 10/15/21 - Home Lab
+CentOS will come with two files, DVD1 and DVD2. DVD1 we use because its less intensive. Install DVD2 "If you want the kitchen sink"
