@@ -46,7 +46,8 @@
 2. Select manual install for operating system (Linux -> CentOS 6 x 64 bit)
 3. Give it 20GB of drive space, 1GB of memory, change the network adapter to VMNET 5 and create a CD/ROM with the CentOS ISO.
 4. Start VM
-5. Install with default settings except for clicking yes to the GRUB boot loader with /dev/sda. Be sure to use generic usernames and a strong, non-personal password.
-6. Once you reach the installation complete screen, force a power off (not natural shutdown). This will be the base kali VM and all VMs you interact with will be clones. Remove the CD/ROM
-7. Create a linked clone of the kali base.
-8. Launch VM and ensure networking works. You are done.
+5. Skip start tests and install using defaults. Use all of the allocated space. Stop when you reach software installation.
+6. Add a Web Server when selecting software and customize it now. Add development tools and server platform development.
+7. Reboot the VM, login and add a new generic user. Add the user to the wheel group so they have administrative privileges. 
+8. Edit file /etc/sysconfig/network-scripts/ifcfg-eth0 and remove the hardware address, change the ONBOOT to yes and delete the UUID.
+9. Remove /etc/udev/rules.d/70-persistent-net.rules
