@@ -23,3 +23,10 @@ There is quite a bit of gray space here, which we also explored.
 
 ## 10/15/21 - Home Lab
 CentOS will come with two files, DVD1 and DVD2. DVD1 we use because its less intensive. Install DVD2 "If you want the kitchen sink"
+
+## 10/29/21 - Reverse Shells
+* This week we created multiple reverse shells using different tools and creating our own
+  * weevely is my preferred tool as it obfuscates commands run and their outputs
+* There are multiple ways to execute python3 scripts or one-liners to accomplish a reverse shell.
+  * However, many of them (including the one I tried to create) had a syntax error when I entered my listener's IP which Quentin and I could not figure out.
+* Windows Defender actually did something good by blocking my attempt at creating a backdoor. I had to actively turn off Windows Defender to get the command to work.
