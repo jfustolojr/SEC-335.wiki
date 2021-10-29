@@ -51,3 +51,5 @@
 7. Reboot the VM, login and add a new generic user. Add the user to the wheel group so they have administrative privileges. 
 8. Edit file /etc/sysconfig/network-scripts/ifcfg-eth0 and remove the hardware address, change the ONBOOT to yes and delete the UUID.
 9. Remove /etc/udev/rules.d/70-persistent-net.rules
+10. Remove the CD/ROM, create a snapshot of the VM, and make a linked clone using the snapshot.
+11. Test that networking and if it can communicate, you are done.
